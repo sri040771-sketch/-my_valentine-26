@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>To my love of my life Shakir.M 🤍</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: pink;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    h1 { margin-top: 50px; }
+    #noBtn {
+      position: absolute;
+      transition: transform 0.2s;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    #yesBtn { background-color: white; color: black; }
+  </style>
+</head>
+<body>
+
+<h1>To my love of my life Shakir.M 🤍</h1>
+<h2>Will You Be My Valentine? 🤍</h2>
+
+<button id="yesBtn" onclick="love()">Yes 🤍</button>
+<button id="noBtn" onmouseover="moveButton()">No 😜</button>
+
+<script>
+function moveButton() {
+  var button = document.getElementById("noBtn");
+  var maxX = window.innerWidth - button.offsetWidth - 20;
+  var maxY = window.innerHeight - button.offsetHeight - 20;
+
+  var x = Math.random() * maxX;
+  var y = Math.random() * maxY;
+
+  // Move the button
+  button.style.left = x + "px";
+  button.style.top = y + "px";
+
+  // Rotate randomly
+  var angle = Math.random() * 360;
+  button.style.transform = "rotate(" + angle + "deg)";
+}
+
+function love() {
+  document.body.innerHTML = "<h1 style='margin-top:100px; text-align:center;'>I Love You Forever Shakir.M 🤍🥹</h1>";
+}
+</script>
+
+</body>
+</html>
